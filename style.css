@@ -1,0 +1,68 @@
+/* 1. Basic Reset */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* 2. Center everything and style the "cards" */
+div {
+    background: white;
+    max-width: 600px;
+    margin: 20px auto; /* Centers the div horizontally */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* 3. Style the Header and Image */
+.container {
+    text-align: center;
+}
+
+img {
+    border-radius: 10px;
+    max-width: 100%; /* Makes it responsive */
+    height: auto;
+}
+
+/* 4. Headings */
+h1 {
+    color: #2c3e50;
+}
+
+h2 {
+    color: #3498db;
+    border-bottom: 2px solid #3498db;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* 5. Lists and Links */
+ul, ol {
+    margin-left: 20px;
+}
+
+a {
+    color: white;
+    background-color: #3498db;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+a:hover {
+    background-color: #2980b9;
+}
+
+/* 6. Clean up the divider */
+hr {
+    border: 0;
+    height: 1px;
+    background: #eee;
+    margin-top: 20px;
+}
